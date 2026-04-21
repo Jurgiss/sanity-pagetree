@@ -1,0 +1,25 @@
+{
+  "name": "rgx-sanity-pagetree",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:studio": "npm run dev -w apps/studio",
+    "dev:web": "npm run dev -w apps/web",
+    "build:studio": "npm run build -w apps/studio",
+    "build:web": "npm run build -w apps/web",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "overrides": {
+    "@q42/sanity-plugin-page-tree": {
+      "sanity": "$sanity",
+      "react": "$react"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

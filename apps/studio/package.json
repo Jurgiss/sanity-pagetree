@@ -1,0 +1,30 @@
+{
+  "name": "@apps/studio",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "sanity dev",
+    "start": "sanity start",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cms/core": "*",
+    "@q42/sanity-plugin-page-tree": "^2.0.0",
+    "@sanity/icons": "^3.7.4",
+    "@sanity/ui": "^3.1.11",
+    "@sanity/uuid": "^3.0.2",
+    "@sanity/vision": "^5.21.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "sanity": "^5.21.0",
+    "styled-components": "^6.1.13"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/styled-components": "^5.1.34",
+    "typescript": "^5.5.4"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@cms/core",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schemas": "./src/schemas/index.ts",
+    "./page-tree.config": "./src/page-tree.config.ts",
+    "./sanity-client": "./src/sanity-client.ts",
+    "./env": "./src/env.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@q42/sanity-plugin-page-tree": "^2.0.0",
+    "@sanity/client": "^6 || ^7",
+    "sanity": "^5"
+  },
+  "devDependencies": {
+    "@q42/sanity-plugin-page-tree": "^2.0.0",
+    "@sanity/client": "^7.1.0",
+    "sanity": "^5.21.0",
+    "typescript": "^5.5.4"
+  }
+}
