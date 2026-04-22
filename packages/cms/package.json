@@ -8,7 +8,7 @@
   "exports": {
     ".": "./src/index.ts",
     "./schemas": "./src/schemas/index.ts",
-    "./page-tree.config": "./src/page-tree.config.ts",
+    "./page-tree": "./src/page-tree.ts",
     "./sanity-client": "./src/sanity-client.ts",
     "./env": "./src/env.ts"
   },
@@ -16,12 +16,12 @@
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "@q42/sanity-plugin-page-tree": "^2.0.0",
+    "@pkg/page-tree": "*",
     "@sanity/client": "^6 || ^7",
     "sanity": "^5"
   },
   "devDependencies": {
-    "@q42/sanity-plugin-page-tree": "^2.0.0",
+    "@pkg/page-tree": "*",
     "@sanity/client": "^7.1.0",
     "sanity": "^5.21.0",
     "typescript": "^5.5.4"

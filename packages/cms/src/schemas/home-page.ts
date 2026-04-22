@@ -1,11 +1,12 @@
-import { definePageType } from '@q42/sanity-plugin-page-tree';
+import { HomeIcon } from '@sanity/icons';
 import { defineField, defineType } from 'sanity';
-import { pageTreeConfig } from '../page-tree.config';
+import { pageTree } from '../page-tree';
 
 const base = defineType({
   name: 'homePage',
   type: 'document',
   title: 'Home Page',
+  icon: HomeIcon,
   fields: [
     defineField({
       name: 'title',
@@ -20,4 +21,4 @@ const base = defineType({
   ],
 });
 
-export const homePageType = definePageType(base, pageTreeConfig, { isRoot: true });
+export const homePageType = pageTree.asPageTreeNode(base, { isRoot: true });

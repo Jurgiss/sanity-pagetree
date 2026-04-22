@@ -1,12 +1,12 @@
-import { definePageType } from '@q42/sanity-plugin-page-tree';
+import { DocumentTextIcon } from '@sanity/icons';
 import { defineField, defineType } from 'sanity';
-import { pageTreeConfig } from '../page-tree.config';
-import { withHiddenParent } from './with-hidden-parent';
+import { pageTree } from '../page-tree';
 
 const base = defineType({
   name: 'demoArticle',
   type: 'document',
   title: '[Demo] Article',
+  icon: DocumentTextIcon,
   fields: [
     defineField({ name: 'title', type: 'string', validation: r => r.required() }),
     defineField({ name: 'summary', type: 'text', rows: 3 }),
@@ -14,4 +14,4 @@ const base = defineType({
   ],
 });
 
-export const demoArticleType = withHiddenParent(definePageType(base, pageTreeConfig));
+export const demoArticleType = pageTree.asPageTreeNode(base);

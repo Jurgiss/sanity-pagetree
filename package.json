@@ -13,12 +13,6 @@
     "build:web": "npm run build -w apps/web",
     "typecheck": "npm run typecheck --workspaces --if-present"
   },
-  "overrides": {
-    "@q42/sanity-plugin-page-tree": {
-      "sanity": "$sanity",
-      "react": "$react"
-    }
-  },
   "engines": {
     "node": ">=20"
   }

@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@cms/core": "*",
-    "@q42/sanity-plugin-page-tree": "^2.0.0",
+    "@pkg/page-tree": "*",
     "@sanity/icons": "^3.7.4",
     "@sanity/ui": "^3.1.11",
     "@sanity/uuid": "^3.0.2",
@@ -22,6 +22,7 @@
     "styled-components": "^6.1.13"
   },
   "devDependencies": {
+    "@sanity/cli": "^6.3.2",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
     "@types/styled-components": "^5.1.34",

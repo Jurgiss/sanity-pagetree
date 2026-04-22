@@ -1,12 +1,12 @@
 import { notFound } from 'next/navigation';
-import { pageTreeClient } from '../../lib/page-tree-client';
+import { webPageTree } from '../../lib/page-tree';
 import { sanityClient } from '../../lib/sanity';
 import { PageRenderer } from '../../components/page-renderer';
 
 type Params = { slug?: string[] };
 
 export async function generateStaticParams(): Promise<Params[]> {
-  const all = await pageTreeClient.getAllPageMetadata();
+  const all = await webPageTree.getAllPages();
   return all.map(meta => ({
     slug: meta.path.replace(/^\//, '').split('/').filter(Boolean),
   }));
@@ -16,7 +16,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
   const { slug = [] } = await params;
   const path = '/' + slug.join('/');
 
-  const meta = await pageTreeClient.getPageMetadataByPath(path);
+  const meta = await webPageTree.getPageByPath(path);
   if (!meta) notFound();
 
   const doc = await sanityClient.fetch<Record<string, unknown> | null>(

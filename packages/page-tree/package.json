@@ -1,0 +1,40 @@
+{
+  "name": "@pkg/page-tree",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./studio": "./src/studio/index.ts",
+    "./next": "./src/next/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@sanity/client": "^6 || ^7",
+    "@sanity/icons": "^3",
+    "@sanity/ui": "^3",
+    "@sanity/uuid": "^3",
+    "react": "^18 || ^19",
+    "sanity": "^5"
+  },
+  "peerDependenciesMeta": {
+    "@sanity/icons": { "optional": true },
+    "@sanity/ui": { "optional": true },
+    "@sanity/uuid": { "optional": true },
+    "react": { "optional": true }
+  },
+  "devDependencies": {
+    "@sanity/client": "^7.1.0",
+    "@sanity/icons": "^3.7.4",
+    "@sanity/ui": "^3.1.11",
+    "@sanity/uuid": "^3.0.2",
+    "@types/react": "^19.1.0",
+    "react": "^19.1.0",
+    "sanity": "^5.21.0",
+    "typescript": "^5.5.4"
+  }
+}

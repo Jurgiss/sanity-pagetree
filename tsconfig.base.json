@@ -15,7 +15,10 @@
     "forceConsistentCasingInFileNames": true,
     "baseUrl": ".",
     "paths": {
-      "@cms/*": ["packages/cms/src/*"]
+      "@cms/*": ["packages/cms/src/*"],
+      "@pkg/page-tree": ["packages/page-tree/src/index.ts"],
+      "@pkg/page-tree/studio": ["packages/page-tree/src/studio/index.ts"],
+      "@pkg/page-tree/next": ["packages/page-tree/src/next/index.ts"]
     }
   }
 }

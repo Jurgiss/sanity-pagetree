@@ -7,8 +7,6 @@
   },
   "include": [
     "sanity.config.ts",
-    "sanity.cli.ts",
-    "src/**/*.ts",
-    "src/**/*.tsx"
+    "sanity.cli.ts"
   ]
 }
